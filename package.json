@@ -1,0 +1,15 @@
+{
+  "name": "video-to-script-workbench",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "pnpm --filter @vts/web dev",
+    "build": "pnpm --filter @vts/web build",
+    "lint": "pnpm --filter @vts/web lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

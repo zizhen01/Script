@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: Avenir Next, Avenir, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme: light;
+  background: #f7f3ea;
+  color: #20201c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background:
+    linear-gradient(90deg, rgba(32, 32, 28, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(32, 32, 28, 0.04) 1px, transparent 1px),
+    #f7f3ea;
+  background-size: 56px 56px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #d7a443;
+  color: #20201c;
+}
